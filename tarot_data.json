@@ -1,0 +1,158 @@
+{
+  "major_arcana": [
+    {
+      "id": 0,
+      "name": "The Fool",
+      "korean_name": "바보",
+      "upright_meaning": "새로운 시작, 순수함, 자유로운 정신",
+      "reversed_meaning": "무모함, 경솔함, 위험한 선택"
+    },
+    {
+      "id": 1,
+      "name": "The Magician",
+      "korean_name": "마법사",
+      "upright_meaning": "의지력, 창조력, 실행력",
+      "reversed_meaning": "조작, 속임수, 능력 부족"
+    },
+    {
+      "id": 2,
+      "name": "The High Priestess",
+      "korean_name": "여교황",
+      "upright_meaning": "직감, 내면의 지혜, 신비로운 지식",
+      "reversed_meaning": "직감 무시, 비밀, 내면의 혼란"
+    },
+    {
+      "id": 3,
+      "name": "The Empress",
+      "korean_name": "여황제",
+      "upright_meaning": "풍요로움, 창조성, 모성애",
+      "reversed_meaning": "의존성, 과잉보호, 창조력 부족"
+    },
+    {
+      "id": 4,
+      "name": "The Emperor",
+      "korean_name": "황제",
+      "upright_meaning": "권위, 안정성, 리더십",
+      "reversed_meaning": "독재, 경직성, 권위 남용"
+    },
+    {
+      "id": 5,
+      "name": "The Hierophant",
+      "korean_name": "교황",
+      "upright_meaning": "전통, 교육, 영적 지도",
+      "reversed_meaning": "반항, 비전통적, 독단적"
+    },
+    {
+      "id": 6,
+      "name": "The Lovers",
+      "korean_name": "연인",
+      "upright_meaning": "사랑, 조화, 선택",
+      "reversed_meaning": "불화, 잘못된 선택, 관계 문제"
+    },
+    {
+      "id": 7,
+      "name": "The Chariot",
+      "korean_name": "전차",
+      "upright_meaning": "승리, 의지력, 자제력",
+      "reversed_meaning": "패배, 통제력 상실, 방향성 부족"
+    },
+    {
+      "id": 8,
+      "name": "Strength",
+      "korean_name": "힘",
+      "upright_meaning": "내면의 힘, 용기, 인내",
+      "reversed_meaning": "약함, 자신감 부족, 내면의 갈등"
+    },
+    {
+      "id": 9,
+      "name": "The Hermit",
+      "korean_name": "은둔자",
+      "upright_meaning": "내적 탐구, 지혜, 영적 여행",
+      "reversed_meaning": "고립, 외로움, 내적 혼란"
+    },
+    {
+      "id": 10,
+      "name": "Wheel of Fortune",
+      "korean_name": "운명의 바퀴",
+      "upright_meaning": "행운, 변화, 운명의 전환",
+      "reversed_meaning": "불운, 통제 불가능한 변화"
+    },
+    {
+      "id": 11,
+      "name": "Justice",
+      "korean_name": "정의",
+      "upright_meaning": "공정함, 균형, 진실",
+      "reversed_meaning": "불공정, 편견, 불균형"
+    },
+    {
+      "id": 12,
+      "name": "The Hanged Man",
+      "korean_name": "매달린 사람",
+      "upright_meaning": "희생, 새로운 관점, 기다림",
+      "reversed_meaning": "무의미한 희생, 지연, 저항"
+    },
+    {
+      "id": 13,
+      "name": "Death",
+      "korean_name": "죽음",
+      "upright_meaning": "변화, 재생, 끝과 시작",
+      "reversed_meaning": "변화에 대한 저항, 정체"
+    },
+    {
+      "id": 14,
+      "name": "Temperance",
+      "korean_name": "절제",
+      "upright_meaning": "균형, 조화, 절제",
+      "reversed_meaning": "불균형, 과도함, 조급함"
+    },
+    {
+      "id": 15,
+      "name": "The Devil",
+      "korean_name": "악마",
+      "upright_meaning": "유혹, 속박, 물질적 욕망",
+      "reversed_meaning": "해방, 자유, 유혹에서 벗어남"
+    },
+    {
+      "id": 16,
+      "name": "The Tower",
+      "korean_name": "탑",
+      "upright_meaning": "급작스러운 변화, 파괴, 깨달음",
+      "reversed_meaning": "내적 변화, 점진적 변화"
+    },
+    {
+      "id": 17,
+      "name": "The Star",
+      "korean_name": "별",
+      "upright_meaning": "희망, 영감, 치유",
+      "reversed_meaning": "절망, 실망, 희망 상실"
+    },
+    {
+      "id": 18,
+      "name": "The Moon",
+      "korean_name": "달",
+      "upright_meaning": "직감, 환상, 무의식",
+      "reversed_meaning": "혼란, 속임수, 불안"
+    },
+    {
+      "id": 19,
+      "name": "The Sun",
+      "korean_name": "태양",
+      "upright_meaning": "성공, 기쁨, 활력",
+      "reversed_meaning": "일시적 실패, 지연된 성공"
+    },
+    {
+      "id": 20,
+      "name": "Judgement",
+      "korean_name": "심판",
+      "upright_meaning": "재생, 각성, 새로운 시작",
+      "reversed_meaning": "자기 의심, 가혹한 판단"
+    },
+    {
+      "id": 21,
+      "name": "The World",
+      "korean_name": "세계",
+      "upright_meaning": "완성, 성취, 만족",
+      "reversed_meaning": "미완성, 지연, 목표 달성 실패"
+    }
+  ]
+}
